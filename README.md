@@ -1,5 +1,7 @@
 # PS1《龙战士 4》（Breath of Fire IV）简体中文化工具链与技术文档
 
+<img width="640" height="480" alt="111" src="https://github.com/user-attachments/assets/d2948fa5-103b-4e81-b47d-d92136b10e93" />
+
 **简体中文** | [English](README.en.md)
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
