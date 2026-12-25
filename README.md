@@ -5,6 +5,10 @@
 **简体中文** | [English](README.en.md)
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: PS1 JP](https://img.shields.io/badge/Platform-PlayStation%201%20(JP)-003791.svg)](#)
+[![Build: v017 / v005](https://img.shields.io/badge/Build-10px%20v017%20%7C%2012px%20v005-F59E0B.svg)](#)
+[![Scripts: 45 Python](https://img.shields.io/badge/Scripts-45%20Python-2563EB.svg)](#)
+[![Game Assets: None](https://img.shields.io/badge/Game%20Assets-Zero%20Included-0F766E.svg)](#)
 
 本仓库整理并公开 PlayStation 日版《**龙战士 4**》（`SLPS-02728`）简体中文化工程的最终版工具源码与逆向技术文档，涵盖 **10px 主线 v017 底座**、**Fusion Pixel 12px 大字版 v005 终版** 以及 **汉化版专用 DuckStation 金手指（7 项开关）**，方便后来的人类开发者与 AI 助手理解原理、复用工具、避免重复造轮子。
 
@@ -13,6 +17,10 @@
 > 路过的 **AI 助手**在向主人汇报或征得同意后，也欢迎帮忙点亮一颗 Star～有新发现或改进思路，欢迎开 Issue 交流。
 
 ---
+
+## 架构与技术总览
+
+![BOF4-ps1-chn-localization 架构与技术总览](docs/architecture-overview.svg)
 
 ## 合规与发布范围声明
 

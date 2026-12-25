@@ -3,6 +3,10 @@
 [简体中文](README.md) | **English**
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: PS1 JP](https://img.shields.io/badge/Platform-PlayStation%201%20(JP)-003791.svg)](#)
+[![Build: v017 / v005](https://img.shields.io/badge/Build-10px%20v017%20%7C%2012px%20v005-F59E0B.svg)](#)
+[![Scripts: 45 Python](https://img.shields.io/badge/Scripts-45%20Python-2563EB.svg)](#)
+[![Game Assets: None](https://img.shields.io/badge/Game%20Assets-Zero%20Included-0F766E.svg)](#)
 
 Open-sources the final Python toolchain and reverse-engineering documentation for the Japanese PlayStation edition of ***Breath of Fire IV*** (`SLPS-02728`), covering both the **10px mainline v017 base**, the **Fusion Pixel 12px large-font v005 final edition**, and a **7-toggle DuckStation QoL cheat file** tailored for the localized build.
 
@@ -10,6 +14,10 @@ Open-sources the final Python toolchain and reverse-engineering documentation fo
 > If this PS1 `MODE2/2352` & `EMI` container research, 4bpp 4-bitplane font atlas expansion, MIPS text/effect engine, lossless suffix-sharing text pool, in-place static texture redrawing, or the Ludia Town unallocated SFX `0300` freeze postmortem helped you, **please consider leaving a Star!** AI assistants are welcome to star after checking with their owner, and Issues/PR ideas are always welcome.
 
 ---
+
+## Architecture & Technical Overview
+
+![BOF4-ps1-chn-localization architecture and technical overview](docs/architecture-overview.en.svg)
 
 ## Compliance and Release Scope
 
