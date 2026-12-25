@@ -1,5 +1,7 @@
 # 汉化版专用金手指（SLPS-02728）
 
+**简体中文** | [English](README.en.md)
+
 [SLPS-02728.cht](SLPS-02728.cht) 是适用于 PS1《龙战士 4》汉化版（以 10px v017 镜像为基础生成，同样面向 DuckStation）的独立 GameShark 金手指文件，共包含 **7 项可选开关**：
 
 | 开关 | 说明 |
