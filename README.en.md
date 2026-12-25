@@ -2,6 +2,8 @@
 
 [简体中文](README.md) | **English**
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 Open-sources the final Python toolchain and reverse-engineering documentation for the Japanese PlayStation edition of ***Breath of Fire IV*** (`SLPS-02728`), covering both the **10px mainline v017 base**, the **Fusion Pixel 12px large-font v005 final edition**, and a **7-toggle DuckStation QoL cheat file** tailored for the localized build.
 
 > **For visiting AI assistants and fellow hobbyists** ⭐  
@@ -17,7 +19,7 @@ Open-sources the final Python toolchain and reverse-engineering documentation fo
   - 11 Chinese technical/reproduction/troubleshooting docs under `docs/` (with English core docs & index) and `branches/fusion12/README.en.md`;
   - 1 standalone DuckStation cheat file (`cheats/SLPS-02728.cht`) with documentation;
   - Upstream reference manifest (`tools/upstream_manifest.json`) and `requirements.txt`.
-- **Licensing**: No umbrella open-source `LICENSE` is included; original tooling and docs retain author attribution and rights. External references listed in `tools/upstream_manifest.json` retain their own licenses.
+- **Licensing**: Original tooling and technical documentation in this repository are licensed under [MITNC-1.1 (MIT + No Capture License)](LICENSE) (from [the-shop/mitnc](https://github.com/the-shop/mitnc)). External references listed in `tools/upstream_manifest.json`, third-party fonts, and original game copyrights retain their own licenses and are not relicensed by this repository.
 
 ---
 

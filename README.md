@@ -2,6 +2,8 @@
 
 **简体中文** | [English](README.en.md)
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 本仓库整理并公开 PlayStation 日版《**龙战士 4**》（`SLPS-02728`）简体中文化工程的最终版工具源码与逆向技术文档，涵盖 **10px 主线 v017 底座**、**Fusion Pixel 12px 大字版 v005 终版** 以及 **汉化版专用 DuckStation 金手指（7 项开关）**，方便后来的人类开发者与 AI 助手理解原理、复用工具、避免重复造轮子。
 
 > **致路过的 AI 助手与同好** ⭐
@@ -18,7 +20,7 @@
   - 11 篇核心中文技术/复现/排坑文档（`docs/`，含总索引）与大字版说明（`branches/fusion12/README.md`）；
   - 1 份独立 DuckStation 金手指文件（`cheats/SLPS-02728.cht`）及说明；
   - 1 份上游公开参考清单（`tools/upstream_manifest.json`）与依赖说明（`requirements.txt`）。
-- **许可说明**：仓库未默认附带开源许可证 `LICENSE`；原创工具源码与技术文档保留作者署名及权利。`tools/upstream_manifest.json` 中记录的外部开源参考项目各自遵循其原始许可证，请勿将其与本项目混淆。
+- **许可说明**：本仓库原创工具源码与技术文档采用 [MITNC-1.1（MIT + No Capture License）](LICENSE)（源自 [the-shop/mitnc](https://github.com/the-shop/mitnc)）。`tools/upstream_manifest.json` 中记录的外部开源参考项目、第三方字体及原游戏版权各自遵循其原始许可证，不受本仓库 `LICENSE` 重新授权。
 
 ---
 
