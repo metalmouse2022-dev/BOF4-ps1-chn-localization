@@ -1,0 +1,39 @@
+[
+  {
+    "project": "bof-text-editor",
+    "url": "https://github.com/glitch-in-the-herring/bof-text-editor",
+    "commit": "7b8147b274a79e2f1038731c3cadc53d56337a2e",
+    "license": "MIT",
+    "path": "tools/upstream/bof-text-editor",
+    "downloaded": "2026-11-10",
+    "executed_upstream_injector": false
+  },
+  {
+    "project": "bof4-text-extractor",
+    "url": "https://github.com/glitch-in-the-herring/bof4-text-extractor",
+    "commit": "a8abb3ac459c12e9d31cc9aa34e1f86ccb8456dc",
+    "license": "MIT",
+    "path": "tools/upstream/bof4-text-extractor",
+    "downloaded": "2026-11-10",
+    "executed_upstream_injector": false
+  },
+  {
+    "project": "bof4-notes",
+    "url": "https://github.com/glitch-in-the-herring/bof4-notes",
+    "commit": "f66873128e54f778d429f16bf950e93d4c0e6964",
+    "license": "CC-BY-SA-4.0",
+    "path": "tools/upstream/bof4-notes",
+    "downloaded": "2026-11-10",
+    "executed_upstream_injector": false
+  },
+  {
+    "project": "bof4-recomp",
+    "url": "https://github.com/plaught-armor/bof4-recomp",
+    "commit": "019605d2592b4a330ee6089747ef6fe855c0a00a",
+    "license": "GPL-3.0",
+    "path": "tools/upstream/bof4-recomp",
+    "downloaded": "2026-11-10",
+    "executed_upstream_injector": false,
+    "use": "Read-only documentation: EMI type-3 32x32-halfword tiling. US-version address labels not applied to JP executable."
+  }
+]

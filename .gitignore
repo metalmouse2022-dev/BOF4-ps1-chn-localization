@@ -1,0 +1,51 @@
+# 游戏镜像与二进制产物
+*.img
+*.bin
+*.cue
+*.chd
+*.iso
+*.pending
+
+# 字体与图片素材
+*.ttf
+*.otf
+*.ttc
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+*.gif
+
+# 缓存与数据库
+__pycache__/
+*.pyc
+*.pyo
+*.sqlite3
+*.sqlite3-*
+
+# 原工程本地数据与完整语料（严禁上传）
+original/
+extracted/
+pc_cn/
+work/
+build/
+backup/
+fonts/
+translations/
+branches/fusion12/文本/
+branches/fusion12/镜像_*/
+branches/fusion12/tmp_*/
+tools/upstream/
+tools/ocr_packages/
+tools/offline_ocr/
+
+# 敏感配置与密钥
+.env
+.env.*
+*secret*
+*token*
+*credential*
+*apikey*
+*.key
+*.pem

@@ -1,0 +1,5 @@
+# PS1《龙战士4》汉化工具链 Python 依赖（Python 3.12+）
+# 说明：bof4_formats.py、phase1_inventory.py、extract_text.py 等基础解析脚本仅用标准库。
+numpy
+Pillow
+capstone
